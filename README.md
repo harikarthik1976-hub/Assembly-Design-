@@ -40,10 +40,16 @@ These tools help to create accurate mechanical assemblies and verify the positio
 
 ### **4. Output**
 
-https://drive.google.com/drive/folders/108Hvd_VTAoAn9C5Su5zptPy3rQknOBvz?usp=drive_link
+https://drive.google.com/file/d/1D1Djdkv9H-6LCkcUE7mgx6dUO64hWdnZ/view?usp=drive_link
+https://drive.google.com/file/d/1ZkEKfltzUorNel_aT9imF14Ef1yTlXA1/view?usp=drive_link
+https://drive.google.com/file/d/1slKjdrat52S9KcHYXuBTtbek3VDbbnHC/view?usp=drive_link
+
+
 
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/f4b9bdfd-b338-4303-80a1-0a058a61fae4" />
 <img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/76f857be-6fc7-4b39-b474-dffa69d365b9" />
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/c8540053-42fc-4419-99c0-a7b6714834b7" />
+
 
 
 ### **5. Result**
